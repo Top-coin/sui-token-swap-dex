@@ -1,0 +1,12 @@
+[package]
+name = "token_swap_dex"
+version = "1.0.0"
+edition = "2024.beta"
+authors = ["Developer"]
+
+[dependencies]
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "framework/mainnet" }
+
+[addresses]
+token_swap_dex = "0x0"
+sui = "0x2"
